@@ -106,7 +106,7 @@ Run the bot from the command line using `cli.py`.
 For MARKET orders, `price` is omitted safely.
 
 ```bash
-python cli.py place-order \
+python cli.py \
   --symbol BTCUSDT \
   --side BUY \
   --type MARKET \
@@ -118,7 +118,7 @@ python cli.py place-order \
 For LIMIT orders, `price` is required.
 
 ```bash
-python cli.py place-order \
+python cli.py \
   --symbol BTCUSDT \
   --side SELL \
   --type LIMIT \
