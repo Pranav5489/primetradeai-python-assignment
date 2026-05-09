@@ -2,3 +2,6 @@ python-binance
 python-dotenv
 requests
 rich
+typer
+pydantic
+pandas
